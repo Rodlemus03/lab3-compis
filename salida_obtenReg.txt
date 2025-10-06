@@ -1,0 +1,39 @@
+== Ejemplo 3 ==
+LD R1, a
+LD R2, b
+SUB R2, R1, R2
+LD R3, c
+SUB R1, R1, R3
+ADD R1, R2, R1
+LD R1, d
+ST a, R1
+ADD R1, R1, R1
+ST d, R1
+
+== Bloque Java ==
+LDI R1, 4
+ST a, R1
+LDI R2, 8
+ST b, R2
+LD R1, a
+LD R2, b
+ADD R3, R1, R2
+ST c, R3
+SUB R1, R3, R1
+ST d, R1
+LD R1, d
+LD R2, b
+ADD R1, R1, R2
+ST e, R1
+LD R1, e
+LD R3, c
+ADD R1, R1, R3
+ST f, R1
+LD R1, f
+LD R1, d
+SUB R1, R1, R1
+ST g, R1
+LD R1, g
+LD R1, e
+ADD R1, R1, R1
+ST h, R1
